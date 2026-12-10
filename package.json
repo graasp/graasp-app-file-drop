@@ -86,7 +86,7 @@
     "@types/lodash.isobject": "3.0.9",
     "@types/lodash.isstring": "4.0.9",
     "@types/node": "^22.10.5",
-    "@types/react": "18.3.31",
+    "@types/react": "18.3.32",
     "@types/react-dom": "18.3.7",
     "@types/uuid": "^10.0.0",
     "@typescript-eslint/eslint-plugin": "8.19.1",
