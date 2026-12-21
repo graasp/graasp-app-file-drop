@@ -3365,74 +3365,91 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sentry-internal/browser-utils@npm:8.48.0":
-  version: 8.48.0
-  resolution: "@sentry-internal/browser-utils@npm:8.48.0"
+"@sentry/browser-utils@npm:11.29.0":
+  version: 11.29.0
+  resolution: "@sentry/browser-utils@npm:11.29.0"
   dependencies:
-    "@sentry/core": "npm:8.48.0"
-  checksum: 10/49feb55a2ba2ed8317b35b8ed7440a9bec6800270387c990d98db35ef0958f6b46640378a9384e5cb657fbef093b7de7b6633c4cd96078f5b820102811fe7c8e
+    "@sentry/conventions": "npm:^0.38.0"
+    "@sentry/core": "npm:11.29.0"
+    web-vitals: "npm:^6.2.3"
+  checksum: 10/84c05932e63e2ed5132a81e0b26e83fc5936a992d78d3d6aa69b41573845dd3b2b0df26144054a91f4f87dac1cd37414f1a4339e62dc2d7f6d2b5b6d81190662
   languageName: node
   linkType: hard
 
-"@sentry-internal/feedback@npm:8.48.0":
-  version: 8.48.0
-  resolution: "@sentry-internal/feedback@npm:8.48.0"
+"@sentry/browser@npm:11.29.0":
+  version: 11.29.0
+  resolution: "@sentry/browser@npm:11.29.0"
   dependencies:
-    "@sentry/core": "npm:8.48.0"
-  checksum: 10/50dbe4c6a1eff4c961be0a63966d874c8194e00652fdf7a544dfd1a46a27e2780ce7f21bc27f4a47f05985624fa2a43f676f67db06ae6dc7405775459efd46e2
+    "@sentry/browser-utils": "npm:11.29.0"
+    "@sentry/conventions": "npm:^0.38.0"
+    "@sentry/core": "npm:11.29.0"
+    "@sentry/feedback": "npm:11.29.0"
+    "@sentry/replay": "npm:11.29.0"
+    "@sentry/replay-canvas": "npm:11.29.0"
+  checksum: 10/0eedfa29ab9a9b5ff21a6ac51ff38d5a3aed2a5337f97461e0195c2f6128fd8f08672d215ae76a2b6413720e10d7b6e2b2d51c110311af124791e26591df3d4c
   languageName: node
   linkType: hard
 
-"@sentry-internal/replay-canvas@npm:8.48.0":
-  version: 8.48.0
-  resolution: "@sentry-internal/replay-canvas@npm:8.48.0"
-  dependencies:
-    "@sentry-internal/replay": "npm:8.48.0"
-    "@sentry/core": "npm:8.48.0"
-  checksum: 10/c7965bb5a66eada623872e0fef896a3267f344819d155a5f0c3d24057eaacf2c22c582c62de7cec1b67517837e6c4e352d67f96493527cd7844491d31c831437
+"@sentry/conventions@npm:^0.38.0":
+  version: 0.38.0
+  resolution: "@sentry/conventions@npm:0.38.0"
+  checksum: 10/28f714b2bcb818073c4749a92f750bc2695a3c4889f560fb0010fba6dcea298ff9cd65f0408a960a01ac9e112da3824009dbb15cc3bd59246f53ce8c9c4616a9
   languageName: node
   linkType: hard
 
-"@sentry-internal/replay@npm:8.48.0":
-  version: 8.48.0
-  resolution: "@sentry-internal/replay@npm:8.48.0"
+"@sentry/core@npm:11.29.0":
+  version: 11.29.0
+  resolution: "@sentry/core@npm:11.29.0"
   dependencies:
-    "@sentry-internal/browser-utils": "npm:8.48.0"
-    "@sentry/core": "npm:8.48.0"
-  checksum: 10/be7560dc7d82ab716a310ed47076009ba53a3b6ce9a4d0bfdd987da9256edef56afda9f4c2833a808cad935a47b2e3b8e2f97e2bd36975bf82eb2b4be17c00f6
+    "@sentry/conventions": "npm:^0.38.0"
+  checksum: 10/c7d8dd92697b7059825cf17effb86f96530c964c1153a479fcf6ec20fdeaafa17d03dbdd8280c9ffcc5450210f4dbd4952aaf1b628ed2a2277d9d0d123b620ee
   languageName: node
   linkType: hard
 
-"@sentry/browser@npm:8.48.0":
-  version: 8.48.0
-  resolution: "@sentry/browser@npm:8.48.0"
+"@sentry/feedback@npm:11.29.0":
+  version: 11.29.0
+  resolution: "@sentry/feedback@npm:11.29.0"
   dependencies:
-    "@sentry-internal/browser-utils": "npm:8.48.0"
-    "@sentry-internal/feedback": "npm:8.48.0"
-    "@sentry-internal/replay": "npm:8.48.0"
-    "@sentry-internal/replay-canvas": "npm:8.48.0"
-    "@sentry/core": "npm:8.48.0"
-  checksum: 10/5dd74755df73d766be792b2a0b8534f529bb1ebfab7d4111c9ce343a97d9f2015b7bcf9868618e0696d190fb73a9e17bc592252bf3d06121f3cc1472d9921b93
+    "@sentry/core": "npm:11.29.0"
+  checksum: 10/916721d499fc4b4a1892febd96fb701d8d08fc172dd4cd1fe68dba28311e89426ba38d460220ba35494954b2370d6ea38f18566e509d0b25b52e807fdd6e570b
   languageName: node
   linkType: hard
 
-"@sentry/core@npm:8.48.0":
-  version: 8.48.0
-  resolution: "@sentry/core@npm:8.48.0"
-  checksum: 10/1fff8fc1e0681459240ceda5a3b2a7402f7ac73da9fa72e3d6e57e8f994ac246b240739ee0f224d48646bf410980aac4213c3e334e1dcbbd806ed5f496c7bb3c
-  languageName: node
-  linkType: hard
-
-"@sentry/react@npm:~8.48.0":
-  version: 8.48.0
-  resolution: "@sentry/react@npm:8.48.0"
+"@sentry/react@npm:~11.29.0":
+  version: 11.29.0
+  resolution: "@sentry/react@npm:11.29.0"
   dependencies:
-    "@sentry/browser": "npm:8.48.0"
-    "@sentry/core": "npm:8.48.0"
-    hoist-non-react-statics: "npm:^3.3.2"
+    "@sentry/browser": "npm:11.29.0"
+    "@sentry/conventions": "npm:^0.38.0"
+    "@sentry/core": "npm:11.29.0"
   peerDependencies:
-    react: ^16.14.0 || 17.x || 18.x || 19.x
-  checksum: 10/d0fe2252171106025d82c4eca2331de3942f83f81aaee7716286de4a424ece92e52b220bc38496c0f900286e47e4be7a44ea307743696ac61bb160a86a4eb696
+    react: 17.x || 18.x || 19.x
+    react-router: 6.x || 7.x || 8.x
+  peerDependenciesMeta:
+    react-router:
+      optional: true
+  checksum: 10/8e0e2f87daf3ed1053a837c3183331e6870f17034fd41c37ae3768ef54ac5df5d931c01ca600b8a20c18905b58c7a11845722507dd085d16255e2dc8d0072fa2
+  languageName: node
+  linkType: hard
+
+"@sentry/replay-canvas@npm:11.29.0":
+  version: 11.29.0
+  resolution: "@sentry/replay-canvas@npm:11.29.0"
+  dependencies:
+    "@sentry/browser-utils": "npm:11.29.0"
+    "@sentry/core": "npm:11.29.0"
+    "@sentry/replay": "npm:11.29.0"
+  checksum: 10/26b6864425a5266fb66980490e3a1728679f8b619a2637b016dfd96aed867d8cbf753e8100f220ef05e9116b2f465ef00f260ece6314ab668655ad28e6fb96ab
+  languageName: node
+  linkType: hard
+
+"@sentry/replay@npm:11.29.0":
+  version: 11.29.0
+  resolution: "@sentry/replay@npm:11.29.0"
+  dependencies:
+    "@sentry/browser-utils": "npm:11.29.0"
+    "@sentry/core": "npm:11.29.0"
+  checksum: 10/3e9a6a306e86b26d7045727417855f1f8c31d973acc7f8232b579ac761e4b8bbe11d33b324594c4d17cb2a38b99b03ebdc1446b3da6c3e47acf29aa75374156c
   languageName: node
   linkType: hard
 
@@ -8179,7 +8196,7 @@ __metadata:
     "@mui/icons-material": "npm:6.4.12"
     "@mui/lab": "npm:6.0.0-dev.20240529-082515-213b5e33ab"
     "@mui/material": "npm:6.4.12"
-    "@sentry/react": "npm:~8.48.0"
+    "@sentry/react": "npm:~11.29.0"
     "@tanstack/react-query": "npm:4.36.1"
     "@tanstack/react-query-devtools": "npm:4.36.1"
     "@trivago/prettier-plugin-sort-imports": "npm:5.2.2"
@@ -8386,7 +8403,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hoist-non-react-statics@npm:^3.3.1, hoist-non-react-statics@npm:^3.3.2":
+"hoist-non-react-statics@npm:^3.3.1":
   version: 3.3.2
   resolution: "hoist-non-react-statics@npm:3.3.2"
   dependencies:
@@ -13349,6 +13366,13 @@ __metadata:
   bin:
     wait-on: bin/wait-on
   checksum: 10/edfee086741a8630d583cb7799c7ef701d27c162cf3fea5aa7670f53a05cac572951a7070b624cff7d123f15c975e0ceceee37fc230fa68fb0b9e7a0b71ae467
+  languageName: node
+  linkType: hard
+
+"web-vitals@npm:^6.2.3":
+  version: 6.2.3
+  resolution: "web-vitals@npm:6.2.3"
+  checksum: 10/1dd6800c27ef725e5cd4f3e0d7902e017549813474024bd1ce00a3fb839f63109a71e168d4da740cb6c7ddfbfba2d5f2cc1be59dad176ea10732fbd34dbec974
   languageName: node
   linkType: hard
 
